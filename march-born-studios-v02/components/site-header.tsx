@@ -26,7 +26,7 @@ export function SiteHeader() {
           {links.map((link) => (
             <Link key={link.href} href={link.href} onClick={() => setOpen(false)}>{link.label}</Link>
           ))}
-          <a className="nav-book" href="https://march-born-studios.as.me/" target="_blank" rel="noreferrer">Book a session <span>↗</span></a>
+          <a className="nav-book" href="https://marchbornstudios.as.me/" target="_blank" rel="noreferrer">Book a session <span>↗</span></a>
         </nav>
       </div>
     </header>
