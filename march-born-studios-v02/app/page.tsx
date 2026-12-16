@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import { Eyebrow } from "@/components/eyebrow";
 
@@ -12,7 +13,7 @@ export default function Home() {
           <h1>Your audition.<br /><em>Your moment.</em></h1>
           <p className="hero-copy">You bring the performance. We bring the space, the perspective, and someone in your corner.</p>
           <div className="hero-actions">
-            <a className="button button-primary" href="https://march-born-studios.as.me/" target="_blank" rel="noreferrer">Book a session <span>↗</span></a>
+            <a className="button button-primary" href="https://marchbornstudios.as.me/" target="_blank" rel="noreferrer">Book a session <span>↗</span></a>
             <Link className="button button-quiet" href="/about">Get to know us <span>→</span></Link>
           </div>
           <div className="hero-footnote"><span className="status-dot" /> Thoughtful reads. A second pair of eyes. A team in your corner.</div>
@@ -72,7 +73,7 @@ export default function Home() {
         <div className="quote-mark">“</div>
         <blockquote>I've got your back.</blockquote>
         <p>You're the one auditioning. But you're not doing it alone.</p>
-        <a className="button button-glass" href="https://march-born-studios.as.me/" target="_blank" rel="noreferrer">Let's get to work <span>↗</span></a>
+        <a className="button button-glass" href="https://marchbornstudios.as.me/" target="_blank" rel="noreferrer">Let's get to work <span>↗</span></a>
       </section>
 
       <section className="pricing-preview section-pad">
