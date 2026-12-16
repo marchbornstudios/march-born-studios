@@ -9,7 +9,7 @@ export default function Home() {
         <div className="hero-glow hero-glow-one" />
         <div className="hero-glow hero-glow-two" />
         <div className="hero-content">
-          <Eyebrow>SELF-TAPE STUDIO · MISSISSAUGA AREA</Eyebrow>
+          <Eyebrow>SELF-TAPE STUDIO · MISSISSAUGA</Eyebrow>
           <h1>Your audition.<br /><em>Your moment.</em></h1>
           <p className="hero-copy">You bring the performance. We bring the space, the perspective, and someone in your corner.</p>
           <div className="hero-actions">
