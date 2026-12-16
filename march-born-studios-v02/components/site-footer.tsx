@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 
 export function SiteFooter() {
@@ -15,12 +16,12 @@ export function SiteFooter() {
           <Link href="/about">About</Link>
           <Link href="/services">Services</Link>
           <Link href="/contact">Contact</Link>
-          <a href="https://march-born-studios.as.me/" target="_blank" rel="noreferrer">Book a session ↗</a>
+          <a href="https://marchbornstudios.as.me/" target="_blank" rel="noreferrer">Book a session ↗</a>
         </div>
       </div>
       <div className="footer-bottom">
         <span>© {new Date().getFullYear()} March Born Studios</span>
-        <span>Toronto area · By appointment</span>
+        <span>Mississauga · By appointment</span>
       </div>
     </footer>
   );
