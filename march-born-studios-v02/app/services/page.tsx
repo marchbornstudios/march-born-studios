@@ -1,6 +1,7 @@
+
 import { Eyebrow } from "@/components/eyebrow";
 
-const booking = "https://march-born-studios.as.me/";
+const booking = "https://marchbornstudios.as.me/";
 
 export default function Services() {
   return (
