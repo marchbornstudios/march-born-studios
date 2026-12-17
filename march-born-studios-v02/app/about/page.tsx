@@ -1,4 +1,5 @@
 
+import Image from "next/image";
 import { Eyebrow } from "@/components/eyebrow";
 
 export default function About() {
@@ -23,10 +24,19 @@ export default function About() {
       {/* FOUNDER BIO */}
       <section className="about-body section-pad">
         <div className="about-portrait">
-          <div className="portrait-placeholder">
-            <span>MICHAEL S. TAYLOR</span>
-            <small>FOUNDER & ACTOR · PORTRAIT</small>
-          </div>
+          <Image
+            src="/IMG_9250%202.jpg"
+            alt="Michael S. Taylor, founder of March Born Studios"
+            width={900}
+            height={1200}
+            priority
+            style={{
+              width: "100%",
+              height: "auto",
+              display: "block",
+              borderRadius: "inherit",
+            }}
+          />
         </div>
 
         <div className="about-copy">
