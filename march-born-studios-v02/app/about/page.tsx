@@ -65,7 +65,7 @@ export default function About() {
 
           <a
             className="text-link"
-            href="https://www.instagram.com/YOUR_USERNAME/"
+            href="https://www.instagram.com/michaelstaylorofficial/"
             target="_blank"
             rel="noopener noreferrer"
           >
