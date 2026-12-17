@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -19,14 +20,34 @@ export function SiteHeader() {
           <span className="wordmark-main">MARCH BORN</span>
           <span className="wordmark-sub">STUDIOS</span>
         </Link>
-        <button className="menu-toggle" onClick={() => setOpen(!open)} aria-expanded={open} aria-label="Toggle navigation">
+
+        <button
+          className="menu-toggle"
+          onClick={() => setOpen(!open)}
+          aria-expanded={open}
+          aria-label="Toggle navigation"
+        >
           <span /><span />
         </button>
+
         <nav className={`nav-links ${open ? "is-open" : ""}`}>
           {links.map((link) => (
-            <Link key={link.href} href={link.href} onClick={() => setOpen(false)}>{link.label}</Link>
+            <Link
+              key={link.href}
+              href={link.href}
+              onClick={() => setOpen(false)}
+            >
+              {link.label}
+            </Link>
           ))}
-          <a className="nav-book" href="https://marchbornstudios.as.me/" target="_blank" rel="noreferrer">Book a session <span>↗</span></a>
+
+          <Link
+            className="nav-book"
+            href="/book"
+            onClick={() => setOpen(false)}
+          >
+            Book a session <span>↗</span>
+          </Link>
         </nav>
       </div>
     </header>
