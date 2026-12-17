@@ -4,18 +4,39 @@ import { Eyebrow } from "@/components/eyebrow";
 export default function About() {
   return (
     <div className="inner-page">
+
+      {/* INTRODUCTION */}
+      <section className="inner-hero">
+        <Eyebrow>MEET THE FOUNDER</Eyebrow>
+
+        <h1>
+          Michael S.
+          <br />
+          <em>Taylor.</em>
+        </h1>
+
+        <p className="inner-lead">
+          Canadian actor. Founder of March Born Studios.
+        </p>
+      </section>
+
+      {/* FOUNDER BIO */}
       <section className="about-body section-pad">
         <div className="about-portrait">
           <div className="portrait-placeholder">
             <span>MICHAEL S. TAYLOR</span>
-            <small>FOUNDER & ACTOR · MAIN PORTRAIT</small>
+            <small>FOUNDER & ACTOR · PORTRAIT</small>
           </div>
         </div>
 
         <div className="about-copy">
-          <Eyebrow>THE FOUNDER</Eyebrow>
-          <h1>Michael S. Taylor</h1>
-          <div className="section-kicker">FOUNDER & ACTOR</div>
+          <div className="section-kicker">A LITTLE ABOUT ME</div>
+
+          <h2>
+            An actor's
+            <br />
+            <em>perspective.</em>
+          </h2>
 
           <p>
             Michael S. Taylor is a Canadian actor and founder of
@@ -33,76 +54,106 @@ export default function About() {
           </p>
 
           <a
-            className="about-instagram-link"
+            className="text-link"
             href="https://www.instagram.com/YOUR_USERNAME/"
             target="_blank"
             rel="noopener noreferrer"
           >
             Get to know Michael <span>↗</span>
           </a>
+
+          <div className="signature">Michael S. Taylor</div>
+          <div className="signature-caption">
+            FOUNDER & ACTOR, MARCH BORN STUDIOS
+          </div>
         </div>
       </section>
 
-      <section className="about-background section-pad">
-        <div className="section-kicker">THE EXPERIENCE BEHIND THE STUDIO</div>
-        <h2>Built from an actor's perspective.</h2>
+      {/* PROFESSIONAL BACKGROUND */}
+      <section className="section-pad" style={{ paddingTop: "20px" }}>
+        <div className="section-kicker">
+          THE EXPERIENCE BEHIND THE STUDIO
+        </div>
 
-        <div className="about-photo-grid">
-          <div className="about-photo-item">
-            <div className="portrait-placeholder">
+        <h2
+          style={{
+            fontFamily: "Manrope, sans-serif",
+            fontWeight: 500,
+            fontSize: "clamp(34px, 4.5vw, 55px)",
+            letterSpacing: "-0.07em",
+            margin: "28px 0 40px",
+          }}
+        >
+          The journey so far.
+        </h2>
+
+        <div
+          style={{
+            display: "flex",
+            flexWrap: "wrap",
+            gap: "28px",
+          }}
+        >
+          <div style={{ flex: "1 1 280px", minWidth: 0 }}>
+            <div
+              className="portrait-placeholder"
+              style={{ height: "320px" }}
+            >
               <span>TORONTO FILM SCHOOL</span>
-              <small>GRADUATION PHOTOGRAPH</small>
+              <small>GRADUATION</small>
             </div>
-            <div className="section-kicker">EDUCATION</div>
-            <h3>Toronto Film School</h3>
-            <p>Acting for Film, TV & Theatre · Graduate with Distinction</p>
+
+            <div className="section-kicker" style={{ marginTop: "22px" }}>
+              EDUCATION
+            </div>
+            <h3 style={{ fontFamily: "Manrope, sans-serif" }}>
+              Toronto Film School
+            </h3>
+            <p style={{ fontSize: "12px", color: "#777b7e" }}>
+              Acting for Film, TV & Theatre · Graduate with Distinction
+            </p>
           </div>
 
-          <div className="about-photo-item">
-            <div className="portrait-placeholder">
+          <div style={{ flex: "1 1 280px", minWidth: 0 }}>
+            <div
+              className="portrait-placeholder"
+              style={{ height: "320px" }}
+            >
               <span>ON SET</span>
               <small>PRODUCTION PHOTOGRAPH</small>
             </div>
-            <div className="section-kicker">ON-CAMERA EXPERIENCE</div>
-            <h3>Work in front of the camera</h3>
-            <p>Appearances on TLC and Sportsnet.</p>
+
+            <div className="section-kicker" style={{ marginTop: "22px" }}>
+              ON-CAMERA EXPERIENCE
+            </div>
+            <h3 style={{ fontFamily: "Manrope, sans-serif" }}>
+              Film & Television
+            </h3>
+            <p style={{ fontSize: "12px", color: "#777b7e" }}>
+              Appearances on TLC and Sportsnet.
+            </p>
           </div>
         </div>
       </section>
 
-      <section className="about-philosophy section-pad">
+      {/* PERSONAL APPROACH */}
+      <section className="about-manifesto">
         <div className="section-kicker">A PERSONAL APPROACH</div>
-        <h2>I'm here to be part of your team.</h2>
+
+        <blockquote>
+          I'm not here to take over your audition.
+          <br />
+          <em>I've got your back.</em>
+        </blockquote>
 
         <p>
           Every actor works differently. Sometimes a fresh
-          perspective makes all the difference. Sometimes the
-          best thing a reader can do is step back and let the
-          work happen.
-        </p>
-
-        <p>
-          My role is to support your process, not take it over.
-        </p>
-
-        <div className="signature">Michael S. Taylor</div>
-        <div className="signature-caption">
-          FOUNDER & ACTOR, MARCH BORN STUDIOS
-        </div>
-      </section>
-
-      <section className="about-manifesto">
-        <div className="section-kicker">A GUIDING THOUGHT</div>
-        <blockquote>
-          We learn the rules<br />
-          so we can eventually<br />
-          <em>break them.</em>
-        </blockquote>
-        <p>
-          Creative work needs craft. It also needs curiosity,
-          trust, and the freedom to try something new.
+          perspective makes all the difference. Sometimes
+          the best thing a reader can do is step back and
+          let the work happen.
         </p>
       </section>
+
     </div>
   );
 }
