@@ -1,32 +1,107 @@
+
 import { Eyebrow } from "@/components/eyebrow";
 
 export default function About() {
   return (
     <div className="inner-page">
-      <section className="inner-hero">
-        <Eyebrow>THE PERSON BEHIND THE CAMERA</Eyebrow>
-        <h1>A little more<br /><em>human.</em></h1>
-        <p className="inner-lead">March Born Studios is built around a simple belief: the work matters, and so does the person doing it.</p>
-      </section>
       <section className="about-body section-pad">
         <div className="about-portrait">
-          <div className="portrait-placeholder"><span>MICHAEL S. TAYLOR</span><small>FOUNDER & ACTOR · PORTRAIT TO COME</small></div>
+          <div className="portrait-placeholder">
+            <span>MICHAEL S. TAYLOR</span>
+            <small>FOUNDER & ACTOR · MAIN PORTRAIT</small>
+          </div>
         </div>
+
         <div className="about-copy">
-          <div className="section-kicker">MEET YOUR READER</div>
-          <h2>I'm Michael.<br /><em>I've got your back.</em></h2>
-          <p>I know what it's like to care a lot about an audition. I also know how much harder it can feel when you're trying to do everything yourself — finding a reader, setting up the space, making the choices, and then reviewing your own work.</p>
-          <p>I started March Born Studios to make that process feel more collaborative. I want you to walk in, settle in, and have someone genuinely invested in helping you get the best out of the time we have together.</p>
-          <p>My approach is personal and sometimes unorthodox. I'll always let you find your footing first. From there, I can offer another perspective, suggest a different interpretation, or help you try something unexpected. If you're already in a great place, I'll know when to step back.</p>
-          <p>I'm not here to take over your audition. I'm here to be part of your team.</p>
-          <div className="signature">Michael S. Taylor</div>
-          <div className="signature-caption">FOUNDER & ACTOR, MARCH BORN STUDIOS</div>
+          <Eyebrow>THE FOUNDER</Eyebrow>
+          <h1>Michael S. Taylor</h1>
+          <div className="section-kicker">FOUNDER & ACTOR</div>
+
+          <p>
+            Michael S. Taylor is a Canadian actor and founder of
+            March Born Studios. A graduate of Toronto Film School
+            with distinction, his on-camera work includes
+            appearances on TLC and Sportsnet.
+          </p>
+
+          <p>
+            Having experienced the audition process firsthand,
+            Michael created March Born Studios to give actors a
+            professional, thoughtfully equipped environment
+            where they can focus on their performance and do
+            their best work.
+          </p>
+
+          <a
+            className="about-instagram-link"
+            href="https://www.instagram.com/YOUR_USERNAME/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Get to know Michael <span>↗</span>
+          </a>
         </div>
       </section>
+
+      <section className="about-background section-pad">
+        <div className="section-kicker">THE EXPERIENCE BEHIND THE STUDIO</div>
+        <h2>Built from an actor's perspective.</h2>
+
+        <div className="about-photo-grid">
+          <div className="about-photo-item">
+            <div className="portrait-placeholder">
+              <span>TORONTO FILM SCHOOL</span>
+              <small>GRADUATION PHOTOGRAPH</small>
+            </div>
+            <div className="section-kicker">EDUCATION</div>
+            <h3>Toronto Film School</h3>
+            <p>Acting for Film, TV & Theatre · Graduate with Distinction</p>
+          </div>
+
+          <div className="about-photo-item">
+            <div className="portrait-placeholder">
+              <span>ON SET</span>
+              <small>PRODUCTION PHOTOGRAPH</small>
+            </div>
+            <div className="section-kicker">ON-CAMERA EXPERIENCE</div>
+            <h3>Work in front of the camera</h3>
+            <p>Appearances on TLC and Sportsnet.</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="about-philosophy section-pad">
+        <div className="section-kicker">A PERSONAL APPROACH</div>
+        <h2>I'm here to be part of your team.</h2>
+
+        <p>
+          Every actor works differently. Sometimes a fresh
+          perspective makes all the difference. Sometimes the
+          best thing a reader can do is step back and let the
+          work happen.
+        </p>
+
+        <p>
+          My role is to support your process, not take it over.
+        </p>
+
+        <div className="signature">Michael S. Taylor</div>
+        <div className="signature-caption">
+          FOUNDER & ACTOR, MARCH BORN STUDIOS
+        </div>
+      </section>
+
       <section className="about-manifesto">
         <div className="section-kicker">A GUIDING THOUGHT</div>
-        <blockquote>We learn the rules<br />so we can eventually<br /><em>break them.</em></blockquote>
-        <p>Creative work needs craft. It also needs curiosity, trust, and the freedom to try something new.</p>
+        <blockquote>
+          We learn the rules<br />
+          so we can eventually<br />
+          <em>break them.</em>
+        </blockquote>
+        <p>
+          Creative work needs craft. It also needs curiosity,
+          trust, and the freedom to try something new.
+        </p>
       </section>
     </div>
   );
