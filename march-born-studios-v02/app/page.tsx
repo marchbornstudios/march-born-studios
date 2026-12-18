@@ -19,9 +19,23 @@ export default function Home() {
             <em>alone.</em>
           </h1>
 
+          <div
+            style={{
+              fontFamily: "Georgia, serif",
+              fontSize: "23px",
+              fontStyle: "italic",
+              color: "#bfc3c4",
+              marginTop: "-8px",
+              marginBottom: "22px",
+              letterSpacing: "-.025em",
+            }}
+          >
+            In Your Corner.
+          </div>
+
           <p className="hero-copy">
             You bring the performance. We bring the space, the perspective,
-            and someone in your corner.
+            and the support to help you do your best work.
           </p>
 
           <div className="hero-actions">
