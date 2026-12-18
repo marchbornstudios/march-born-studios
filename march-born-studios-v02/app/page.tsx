@@ -14,28 +14,14 @@ export default function Home() {
           <Eyebrow>SELF-TAPE STUDIO · MISSISSAUGA</Eyebrow>
 
           <h1>
-            You're not in this audition
+            In Your
             <br />
-            <em>alone.</em>
+            <em>Corner.</em>
           </h1>
-
-          <div
-            style={{
-              fontFamily: "Georgia, serif",
-              fontSize: "23px",
-              fontStyle: "italic",
-              color: "#bfc3c4",
-              marginTop: "-8px",
-              marginBottom: "22px",
-              letterSpacing: "-.025em",
-            }}
-          >
-            In Your Corner.
-          </div>
 
           <p className="hero-copy">
             You bring the performance. We bring the space, the perspective,
-            and the support to help you do your best work.
+            and someone in your corner.
           </p>
 
           <div className="hero-actions">
