@@ -7,7 +7,10 @@ export default function Services() {
     <div className="inner-page">
       <section className="inner-hero">
         <Eyebrow>SESSIONS & PRICING</Eyebrow>
-        <h1>Focused time.<br /><em>Better together.</em></h1>
+        <h1>
+          Focused time.<br />
+          <em>Better together.</em>
+        </h1>
         <p className="inner-lead">
           A dedicated space and a committed reader, so you can put your
           attention where it belongs: on the audition.
@@ -15,7 +18,14 @@ export default function Services() {
       </section>
 
       <section className="services-list section-pad">
-        <article className="service-card">
+        <article
+          className="service-card"
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            height: "100%",
+          }}
+        >
           <div className="service-card-top">
             <span>01 / STANDARD</span>
             <span>60 MINUTES</span>
@@ -29,11 +39,15 @@ export default function Services() {
                 and capture your audition.
               </p>
             </div>
-            <div className="service-price">$35 <small>CAD</small></div>
+            <div className="service-price">
+              $35 <small>CAD</small>
+            </div>
           </div>
 
-          <p><strong>Best suited for:</strong> Commercial auditions,
-            single-scene auditions, and shorter audition requirements.</p>
+          <p>
+            <strong>Best suited for:</strong> Commercial auditions,
+            single-scene auditions, and shorter audition requirements.
+          </p>
 
           <ul>
             <li>Dedicated recording space</li>
@@ -42,12 +56,23 @@ export default function Services() {
             <li>Audition footage package</li>
           </ul>
 
-          <Link className="button button-primary" href="/book">
+          <Link
+            className="button button-primary"
+            href="/book"
+            style={{ marginTop: "auto", alignSelf: "flex-start" }}
+          >
             Book Standard Session <span>↗</span>
           </Link>
         </article>
 
-        <article className="service-card service-card-featured">
+        <article
+          className="service-card service-card-featured"
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            height: "100%",
+          }}
+        >
           <div className="service-card-top">
             <span>02 / EXTENDED</span>
             <span>2 HOURS</span>
@@ -61,12 +86,16 @@ export default function Services() {
                 experiment, and refine your work without rushing.
               </p>
             </div>
-            <div className="service-price">$50 <small>CAD</small></div>
+            <div className="service-price">
+              $50 <small>CAD</small>
+            </div>
           </div>
 
-          <p><strong>Best suited for:</strong> Multi-scene auditions,
+          <p>
+            <strong>Best suited for:</strong> Multi-scene auditions,
             longer scripts, and auditions requiring additional
-            preparation and review time.</p>
+            preparation and review time.
+          </p>
 
           <ul>
             <li>Two hours of studio time</li>
@@ -76,7 +105,11 @@ export default function Services() {
             <li>Audition footage package</li>
           </ul>
 
-          <Link className="button button-primary" href="/book">
+          <Link
+            className="button button-primary"
+            href="/book"
+            style={{ marginTop: "auto", alignSelf: "flex-start" }}
+          >
             Book Extended Session <span>↗</span>
           </Link>
         </article>
@@ -84,7 +117,10 @@ export default function Services() {
 
       <section className="service-note section-pad">
         <div className="section-kicker">A NOTE ON THE EXPERIENCE</div>
-        <h2>It's your audition.<br /><em>We'll work as a team.</em></h2>
+        <h2>
+          It's your audition.<br />
+          <em>We'll work as a team.</em>
+        </h2>
         <p>
           Every actor arrives with a different process. We start by seeing
           what you need, then adjust. Sometimes that's a light suggestion;
