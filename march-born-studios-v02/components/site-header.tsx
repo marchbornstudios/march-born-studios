@@ -46,7 +46,7 @@ export function SiteHeader() {
             href="/book"
             onClick={() => setOpen(false)}
           >
-            Book a session <span>↗</span>
+            Book a Session <span>↗</span>
           </Link>
         </nav>
       </div>
