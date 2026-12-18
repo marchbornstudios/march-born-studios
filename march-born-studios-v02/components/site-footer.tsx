@@ -10,15 +10,20 @@ export function SiteFooter() {
             <span className="wordmark-main">MARCH BORN</span>
             <span className="wordmark-sub">STUDIOS</span>
           </Link>
-          <p className="footer-note">A better audition starts with a team in your corner.</p>
+
+          <p className="footer-note">
+            A better audition starts with a team in your corner.
+          </p>
         </div>
+
         <div className="footer-links">
           <Link href="/about">About</Link>
           <Link href="/services">Services</Link>
           <Link href="/contact">Contact</Link>
-          <a href="https://marchbornstudios.as.me/" target="_blank" rel="noreferrer">Book a session ↗</a>
+          <Link href="/book">Book a session ↗</Link>
         </div>
       </div>
+
       <div className="footer-bottom">
         <span>© {new Date().getFullYear()} March Born Studios</span>
         <span>Mississauga · By appointment</span>
