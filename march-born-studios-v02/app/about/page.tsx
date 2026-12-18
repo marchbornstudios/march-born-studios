@@ -16,7 +16,10 @@ export default function About() {
           <em>Taylor.</em>
         </h1>
 
-        <p className="inner-lead">
+        <p
+          className="inner-lead"
+          style={{ marginTop: "26px" }}
+        >
           Canadian actor. Founder of March Born Studios.
         </p>
       </section>
@@ -48,14 +51,14 @@ export default function About() {
             <em>perspective.</em>
           </h2>
 
-          <p>
+          <p style={{ color: "#92979a" }}>
             Michael S. Taylor is a Canadian actor and founder of
             March Born Studios. A graduate of Toronto Film School
             with distinction, his on-camera work includes
             appearances on TLC and Sportsnet.
           </p>
 
-          <p>
+          <p style={{ color: "#92979a" }}>
             Having experienced the audition process firsthand,
             Michael created March Born Studios to give actors a
             professional, thoughtfully equipped environment
@@ -148,7 +151,7 @@ export default function About() {
               }}
             >
               <Image
-                src="/TLC%20BTS.jpg"
+                src="/TLC%20BTS.JPEG"
                 alt="Michael S. Taylor behind the scenes on a TLC production"
                 fill
                 sizes="(max-width: 650px) 100vw, 50vw"
