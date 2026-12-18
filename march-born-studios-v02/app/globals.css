@@ -54,7 +54,6 @@ h1 em,h2 em,blockquote em{font-family:Georgia,serif;font-weight:400;letter-spaci
 .hero-scroll span{margin-left:12px}
 .section-pad{padding:125px 10%}
 .intro-section{background:#efefed}
-.section-kicker{color:#85898b}
 .intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:8%;margin-top:42px}
 .intro-grid h2,.principles-heading h2,.pricing-preview h2,.feature-copy h2,.about-copy h2,.service-note h2,.contact-details h2{font:500 clamp(42px,5.1vw,68px)/1.08 'Manrope',sans-serif;letter-spacing:-.07em;margin:0}
 .intro-grid h2 em,.principles-heading h2 em,.pricing-preview h2 em,.feature-copy h2 em,.about-copy h2 em,.service-note h2 em,.contact-details h2 em{color:#777d80}
@@ -428,5 +427,62 @@ h1 em,h2 em,blockquote em{font-family:Georgia,serif;font-weight:400;letter-spaci
 @media (max-width: 850px) {
   .visual-frame {
     left: 20px;
+  }
+}
+
+/* ABOUT PAGE — INTRODUCTION */
+
+.inner-page:has(.about-body) .inner-hero {
+  padding-top: 165px;
+  padding-bottom: 65px;
+}
+
+.inner-page:has(.about-body) .inner-hero h1 {
+  margin-top: 20px;
+  margin-bottom: 12px;
+  font-family: 'Manrope', sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  line-height: .98;
+  letter-spacing: -.075em;
+  color: #f5f5f2;
+}
+
+.inner-page:has(.about-body) .inner-hero h1 em {
+  font-family: 'Manrope', sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  color: inherit;
+  letter-spacing: inherit;
+}
+
+/* ABOUT PAGE — WIDER FOUNDER PORTRAIT */
+
+.inner-page:has(.about-body) .about-portrait {
+  width: 118%;
+  margin-right: -18%;
+  position: sticky;
+  top: 40px;
+}
+
+/* ABOUT PAGE — MOBILE ADJUSTMENTS */
+
+@media(max-width:650px) {
+  .inner-page:has(.about-body) .inner-hero {
+    padding-top: 135px;
+    padding-bottom: 55px;
+  }
+
+  .inner-page:has(.about-body) .inner-hero h1 {
+    font-size: 65px;
+    margin-top: 18px;
+    margin-bottom: 12px;
+  }
+
+  .inner-page:has(.about-body) .about-portrait {
+    width: 100%;
+    margin-right: 0;
+    position: relative;
+    top: auto;
   }
 }
