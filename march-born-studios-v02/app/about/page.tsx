@@ -180,9 +180,9 @@ export default function About() {
         <div className="section-kicker">A PERSONAL APPROACH</div>
 
         <blockquote>
-          I'm not here to take over your audition.
+          Your performance should be
           <br />
-          <em>We've got your back.</em>
+          <em>the only thing on your mind.</em>
         </blockquote>
 
         <p>
