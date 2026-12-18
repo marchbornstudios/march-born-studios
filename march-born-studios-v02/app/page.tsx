@@ -14,9 +14,9 @@ export default function Home() {
           <Eyebrow>SELF-TAPE STUDIO · MISSISSAUGA</Eyebrow>
 
           <h1>
-            You're not in
+            You're not in this audition
             <br />
-            <em>this audition alone.</em>
+            <em>alone.</em>
           </h1>
 
           <p className="hero-copy">
