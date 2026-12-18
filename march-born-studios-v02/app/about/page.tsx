@@ -25,7 +25,7 @@ export default function About() {
       <section className="about-body section-pad">
         <div className="about-portrait">
           <Image
-            src="/IMG_9250%202.jpg"
+            src="/Michael%20S.%20Taylor105781-Edit%202.JPG"
             alt="Michael S. Taylor, founder of March Born Studios"
             width={900}
             height={1200}
@@ -106,11 +106,23 @@ export default function About() {
         >
           <div style={{ flex: "1 1 280px", minWidth: 0 }}>
             <div
-              className="portrait-placeholder"
-              style={{ height: "320px" }}
+              style={{
+                height: "320px",
+                position: "relative",
+                overflow: "hidden",
+                borderRadius: "inherit",
+              }}
             >
-              <span>TORONTO FILM SCHOOL</span>
-              <small>GRADUATION</small>
+              <Image
+                src="/Michael%20S%20Taylor%20Grad.jpg"
+                alt="Michael S. Taylor at his Toronto Film School graduation"
+                fill
+                sizes="(max-width: 650px) 100vw, 50vw"
+                style={{
+                  objectFit: "cover",
+                  objectPosition: "center",
+                }}
+              />
             </div>
 
             <div className="section-kicker" style={{ marginTop: "22px" }}>
@@ -153,7 +165,7 @@ export default function About() {
         <blockquote>
           I'm not here to take over your audition.
           <br />
-          <em>I've got your back.</em>
+          <em>We've got your back.</em>
         </blockquote>
 
         <p>
