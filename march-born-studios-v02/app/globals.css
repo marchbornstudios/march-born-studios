@@ -414,3 +414,19 @@ h1 em,h2 em,blockquote em{font-family:Georgia,serif;font-weight:400;letter-spaci
 .visual-caption {
   z-index: 2;
 }
+
+/* WIDER HOMEPAGE PHOTO — DESKTOP */
+
+@media (min-width: 851px) {
+  .visual-frame {
+    left: -25%;
+  }
+}
+
+/* KEEP TABLET AND MOBILE PHOTO POSITIONING */
+
+@media (max-width: 850px) {
+  .visual-frame {
+    left: 20px;
+  }
+}
