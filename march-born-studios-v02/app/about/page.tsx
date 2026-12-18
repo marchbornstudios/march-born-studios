@@ -104,6 +104,7 @@ export default function About() {
             gap: "28px",
           }}
         >
+          {/* GRADUATION PHOTO */}
           <div style={{ flex: "1 1 280px", minWidth: 0 }}>
             <div
               style={{
@@ -136,13 +137,26 @@ export default function About() {
             </p>
           </div>
 
+          {/* TLC BTS PHOTO */}
           <div style={{ flex: "1 1 280px", minWidth: 0 }}>
             <div
-              className="portrait-placeholder"
-              style={{ height: "320px" }}
+              style={{
+                height: "320px",
+                position: "relative",
+                overflow: "hidden",
+                borderRadius: "inherit",
+              }}
             >
-              <span>ON SET</span>
-              <small>PRODUCTION PHOTOGRAPH</small>
+              <Image
+                src="/TLC%20BTS.jpg"
+                alt="Michael S. Taylor behind the scenes on a TLC production"
+                fill
+                sizes="(max-width: 650px) 100vw, 50vw"
+                style={{
+                  objectFit: "cover",
+                  objectPosition: "center",
+                }}
+              />
             </div>
 
             <div className="section-kicker" style={{ marginTop: "22px" }}>
