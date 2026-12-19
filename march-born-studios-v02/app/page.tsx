@@ -14,9 +14,9 @@ export default function Home() {
           <Eyebrow>SELF-TAPE STUDIO · MISSISSAUGA</Eyebrow>
 
           <h1>
-            In Your
+            We're in
             <br />
-            <em>Corner.</em>
+            <em>Your Corner.</em>
           </h1>
 
           <p className="hero-copy">
