@@ -486,3 +486,51 @@ h1 em,h2 em,blockquote em{font-family:Georgia,serif;font-weight:400;letter-spaci
     top: auto;
   }
 }
+
+/* MOBILE POLISH — MENU AND IMAGE FINISH */
+
+@media(max-width:650px) {
+  .menu-toggle {
+    width:56px;
+    height:48px;
+    padding:10px;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+    flex-shrink:0;
+    cursor:pointer;
+  }
+
+  .menu-toggle span {
+    width:28px;
+    height:1.5px;
+  }
+
+  .nav-links {
+    padding:25px 7% 30px;
+    gap:24px;
+  }
+
+  .nav-links>a:not(.nav-book) {
+    font-size:14px;
+    padding:3px 0;
+  }
+
+  .nav-book {
+    padding:15px 18px;
+    font-size:12px;
+  }
+
+  .visual-frame,
+  .feature-image,
+  .portrait-placeholder,
+  .about-portrait {
+    border-radius:22px;
+    overflow:hidden;
+  }
+
+  .hero-visual {
+    width:100%;
+    align-self:stretch;
+  }
+}
